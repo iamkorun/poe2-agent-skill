@@ -1,4 +1,4 @@
--- Headless PoB (PoE2) calculator for the pw-poe2 skill. Run through luahost.py with cwd = the PoB copy.
+-- Headless PoB (PoE2) calculator for poe2-agent-skill. Run through luahost.py with cwd = the PoB copy.
 -- Env: POB_FILES "a.xml;b.xml", POB_MAIN gem name of the main skill group, POB_SETS "spec,itemset;..."
 --      POB_KEYS "Life,TotalEHP,..." (default list below), POB_ALL=1 also dumps every output value.
 package.path = "lua/?.lua;lua/?/init.lua;" .. package.path

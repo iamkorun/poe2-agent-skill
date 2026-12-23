@@ -14,7 +14,7 @@ Self-made translations don't match the client, so the player can't search them. 
    - `trade.py data items "<base or unique>"` gives base types and uniques. Items pair by position. One group
      (gems) differs in length between EN and TH, so its rows carry a warning: check those on poe2db.
    - `trade.py data static "<currency/omen/rune>"` covers currency, omens, runes, fragments, and pairs by id.
-   - Data is cached 3 days in `%LOCALAPPDATA%\pw-poe2-skill`. Use `--refresh` after a patch.
+   - Data is cached 3 days in `%LOCALAPPDATA%\poe2-agent-skill`. Use `--refresh` after a patch.
 2. **The th trade API** returns Thai property names and mod text on real listings: `trade.py search q.json --lang th`
    (the `type` must be the Thai base name, e.g. `ศิลานำทาง (ระดับ 16)`).
 3. **poe2db**: `https://poe2db.tw/th/<Name_With_Underscores>` (Thai) and `/us/<Name>` (English).

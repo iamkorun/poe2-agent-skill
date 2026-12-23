@@ -13,7 +13,7 @@ function findTree() {
   const env = process.env, name = "Path of Building Community (PoE2)";
   let cfg = {};
   try { cfg = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "..", "local", "config.json"), "utf8")); } catch {}
-  const roots = [path.join(env.LOCALAPPDATA || "", "pw-poe2-skill", "pob"), env.POB_INSTALL, cfg.pob_install,
+  const roots = [path.join(env.LOCALAPPDATA || "", "poe2-agent-skill", "pob"), env.POB_INSTALL, cfg.pob_install,
     ...["APPDATA", "LOCALAPPDATA", "ProgramFiles"].map(v => env[v] && path.join(env[v], name)),
     env.LOCALAPPDATA && path.join(env.LOCALAPPDATA, "Programs", name), ..."CDEFG".split("").map(d => `${d}:/${name}`)].filter(Boolean);
   for (const r of roots) { const t = newestTree(r); if (t) return t; }

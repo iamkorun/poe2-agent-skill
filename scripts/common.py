@@ -18,7 +18,7 @@ for stream in (sys.stdout, sys.stderr):
 SKILL = Path(__file__).resolve().parent.parent
 LOCAL = SKILL / "local"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-CACHE = Path(os.environ.get("LOCALAPPDATA") or Path.home() / ".cache") / "pw-poe2-skill"
+CACHE = Path(os.environ.get("LOCALAPPDATA") or Path.home() / ".cache") / "poe2-agent-skill"
 CACHE.mkdir(parents=True, exist_ok=True)
 
 

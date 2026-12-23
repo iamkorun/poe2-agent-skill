@@ -1,5 +1,5 @@
 ---
-name: pw-poe2
+name: poe2-agent-skill
 description: Path of Exile 2 assistant for Thai and English players - live market prices (poe.ninja), trade search links and instant-buy listings with sellers, exact Thai <-> English item/mod names, poe.ninja builds and characters, Path of Building (decode, headless calc, passive tree scan), gear upgrades, crafting, farming/mapping/atlas/tablet strategy notes, and stash regexes. Detects the current league by itself, so it keeps working in new leagues. Use for any PoE2 question in Thai or English, e.g. "ราคา", "เช็คราคา", "ขอลิงก์ trade", "ขอ url", "หาของ", "ซื้ออะไรดี", "tablet", "แผ่นหิน", "waystone", "ศิลานำทาง", "regex", "บิ้ว", "build", "PoB", "ต้นไม้", "passive tree", "อัปเกรดของ", "คราฟ", "craft", "ฟาร์ม", "farm", "แมพ", "atlas", "omen", "ลางบอกเหตุ", "Ritual", "Abyss", "Expedition", "Delirium", "Breach", "poe.ninja", "poe2db", "ชื่อไทย", "แปลชื่อ", "Thai name", "trade link", "price check", "ลีคใหม่", "new league".
 ---
 
@@ -27,7 +27,7 @@ language, paths and extra rules, and it overrides the defaults below. It is neve
 ## Tools (`scripts/`; run Python with `-I`)
 
 ```bash
-S=~/.claude/skills/pw-poe2/scripts
+S=~/.claude/skills/poe2-agent-skill/scripts
 python -I $S/doctor.py                       # check setup; shows the detected league, PoB, tools
 python -I $S/trade.py link q.json            # trade URL(s) from a query file, no API call
 python -I $S/trade.py search q.json --n 5    # live listings: price | acc#1234 (char) | item, mods with tiers
@@ -48,7 +48,7 @@ bun $S/pob/treescan.js build.xml --main "<skill>"   # cheapest passive chains to
   don't work around it.
 - The league is auto-detected (newest softcore trade league). Override it with `POE2_LEAGUE` or
   `local/config.json` `"league"`, and pass `--league` to price an old league.
-- Caches live in `%LOCALAPPDATA%\pw-poe2-skill` (`~/.cache/pw-poe2-skill` elsewhere).
+- Caches live in `%LOCALAPPDATA%\poe2-agent-skill` (`~/.cache/poe2-agent-skill` elsewhere).
 
 ## What to do for each kind of ask
 

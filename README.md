@@ -1,4 +1,4 @@
-# pw-poe2: Path of Exile 2 skill for Claude Code (ไทย / English)
+# poe2-agent-skill: Path of Exile 2 skill for Claude Code (ไทย / English)
 
 ผู้ช่วย PoE2 สำหรับ Claude Code ใช้ได้ทั้งภาษาไทยและอังกฤษ ทำได้ทั้งเช็คราคา หาลิงก์ trade วิเคราะห์บิ้วด้วย
 Path of Building จริง หาชื่อไอเทมและม็อดภาษาไทยให้ตรงกับในเกม และเก็บโน้ตการฟาร์ม
@@ -26,24 +26,24 @@ Optional: Path of Building Community (PoE2) on Windows for headless calculations
 for fetching poe.ninja characters.
 
 ```bash
-git clone https://github.com/iamkorun/pw-poe2-skill.git ~/.claude/skills/pw-poe2
-python -I ~/.claude/skills/pw-poe2/scripts/doctor.py
+git clone https://github.com/iamkorun/poe2-agent-skill.git ~/.claude/skills/poe2-agent-skill
+python -I ~/.claude/skills/poe2-agent-skill/scripts/doctor.py
 ```
 
 ตั้งค่าส่วนตัว (ไม่บังคับ) / Personal setup (optional):
 
 ```bash
-cp -r ~/.claude/skills/pw-poe2/local.example ~/.claude/skills/pw-poe2/local
+cp -r ~/.claude/skills/poe2-agent-skill/local.example ~/.claude/skills/poe2-agent-skill/local
 # edit local/profile.md (your character, reply language, paths) and local/config.json
 ```
 
 `local/` is git-ignored, so your character name and paths never leave your PC.
 
-Update: `git -C ~/.claude/skills/pw-poe2 pull`
+Update: `git -C ~/.claude/skills/poe2-agent-skill pull`
 
 ## ใช้งาน / Usage
 
-Ask Claude Code in Thai or English, and the skill loads by itself (or type `/pw-poe2`):
+Ask Claude Code in Thai or English, and the skill loads by itself (or type `/poe2-agent-skill`):
 
 - "ขอลิงก์ trade แผ่นหินพิธีกรรม สาย reroll" / "trade link for Ritual tablets with reroll mods"
 - "Omen of Light ราคาเท่าไหร่ตอนนี้" / "price of Omen of Light"
@@ -54,7 +54,7 @@ Ask Claude Code in Thai or English, and the skill loads by itself (or type `/pw-
 The scripts also work by themselves:
 
 ```bash
-S=~/.claude/skills/pw-poe2/scripts
+S=~/.claude/skills/poe2-agent-skill/scripts
 python -I $S/ninja.py ex Ritual "omen" --th
 python -I $S/trade.py data stats "reroll"
 python -I $S/trade.py link my-query.json --lang th

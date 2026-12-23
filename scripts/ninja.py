@@ -1,4 +1,4 @@
-"""poe.ninja PoE2 prices for the pw-poe2 skill (plain HTTP, no GGG quota, cached 15 min).
+"""poe.ninja PoE2 prices for poe2-agent-skill (plain HTTP, no GGG quota, cached 15 min).
 
   ninja.py rates                       divine / exalted / chaos rates
   ninja.py ex TYPE [FILTER]            exchange items of one type, e.g. ex Ritual omen

@@ -1,4 +1,4 @@
-"""Path of Building (PoE2) codes for the pw-poe2 skill.
+"""Path of Building (PoE2) codes for poe2-agent-skill.
 
   pobcode.py decode CODE|FILE [-o build.xml]   PoB import code, a file holding one, or a poe.ninja
                                                character JSON (its pathOfBuildingExport) -> XML

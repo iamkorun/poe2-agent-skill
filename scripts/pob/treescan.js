@@ -13,7 +13,7 @@ const lock = opt("--lock", "").split(",").filter(Boolean);
 const xml = fs.readFileSync(file, "utf8");
 const p = L.parse(xml);
 const chains = L.leafChains(p).filter(c => !lock.includes(c.head));
-const dir = path.join(process.env.LOCALAPPDATA || ".", "pw-poe2-skill", "treescan");
+const dir = path.join(process.env.LOCALAPPDATA || ".", "poe2-agent-skill", "treescan");
 fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
 const files = [path.join(dir, "base.xml")];
 fs.writeFileSync(files[0], xml);

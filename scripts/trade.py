@@ -1,4 +1,4 @@
-"""PoE2 trade2 helper for the pw-poe2 skill.
+"""PoE2 trade2 helper for poe2-agent-skill.
 
 Every search is forced to instant buyout (status "securable"), searches are spaced 13 s apart,
 and a local call log stops the run before GGG's hidden limit (at most 20 calls per 10 minutes,
