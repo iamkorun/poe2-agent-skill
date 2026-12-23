@@ -16,7 +16,6 @@ Write each new answer into the notes: append a section with the fetch date, and 
 | File | Use it for |
 |---|---|
 | `README.md` | Index. Add a row for every new file |
-| `redviles-strats-1.0.md` | Redviles' setups with profit per map, from his public sheet. High Budget Abyss (+ Grand Mirror Delirium) was ~4.7 div/map (7 loot, 2.3 cost) and Mid Budget Abyss ~2.5 div/map. Also: shopping list with stat ids, tablets (Rogue Exile + Monster Rarity), Heart of the Well, Omen of Light (~0.9 div/map EV), Abyssal Depths rush |
 | `abyss-depths-1.0.md` | The Abyssal Depths rush: tablet stat table (Depths + abyss mods, per-pit scaling), waystone regexes, trade links |
 | `expedition-1.0.md` | Grand Expedition chest runs (atlas order, Thai rumour names), Logbook farm, juiced chains, Perfect Flux, Precursor Beacon |
 | `ritual-1.0.md` | Ritual reroll tablets: mods with Thai text and stat ids, 5 trade links with prices (2026-12-23) |
@@ -26,9 +25,6 @@ Account names of sellers are replaced with `(seller)` in shared notes. Fetch fre
 
 ## Refresh recipes
 
-- **Redviles sheet**, CSV per tab (the pubhtml page needs JS):
-  `https://docs.google.com/spreadsheets/d/e/2PACX-1vSyu1v9Q_YJn6Jg0fpsD0iH1oqu2RjxHT5GEZK4hC_ERnvCLO4eAIAz3Eq6Cai63AuEokPwwxpK3QLj/pub?gid=<gid>&single=true&output=csv`.
-  Tab "PoE2 1.0" is gid 490903713. A new league usually gets a new tab: open the pubhtml page in Playwright to find its gid.
 - **Drop prices**: `ninja.py ex Ritual`, `ex Abyss`, `ex Expedition`, `ex Delirium`, `ex Breach`, `ex Fragments`, or
   `ninja.py find "<name>"`.
 - **Tablet and waystone prices**: decode the saved links (`trade.py decode`), put the queries in a list file, then run

@@ -16,7 +16,7 @@ It detects the current league by itself, so it keeps working when a new league s
 | Trade | Builds trade links locally with no API quota (byte-identical to GGG's own ids). Instant-buyout-only searches print seller account and character. Built-in quota guard: 13 s between searches, max 20 calls per 10 min, 10 while the game or Overwolf runs (`scripts/trade.py`) |
 | ไทย ↔ English | Stat ids, base types and currency names paired by id from GGG's English and Thai trade data. Searching the www or th site swaps the base type to that site's language automatically |
 | Builds | Decodes and encodes PoB codes, runs headless Path of Building (same numbers as poe.ninja), dumps poe.ninja characters, and ranks passive chains to see which points are worth the least |
-| Notes | Dated farming notes per game version (`notes/poe2-1.0/`): Abyssal Depths, Expedition, Ritual rerolls, Redviles' strategies, tier list |
+| Notes | Dated farming notes per game version (`notes/poe2-1.0/`): Abyssal Depths, Expedition, Ritual rerolls, tier list |
 | New league | `doctor.py` checks everything; `trade.py verify` finds stat ids that changed; checklist in `references/new-league.md` |
 
 ## ติดตั้ง / Install
@@ -73,6 +73,5 @@ python -I $S/pob/pobcalc.py build.xml --main "Oil Grenade" --runs 3
 - Code and notes: MIT (see `LICENSE`).
 - `scripts/pob/HeadlessWrapper.lua` comes from [Path of Building Community (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2),
   MIT, license in `third_party/PathOfBuilding-LICENSE.md`.
-- Data: [poe.ninja](https://poe.ninja), [poe2db](https://poe2db.tw), the official trade API. Strategy summaries credit
-  [Redviles' strategy sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vSyu1v9Q_YJn6Jg0fpsD0iH1oqu2RjxHT5GEZK4hC_ERnvCLO4eAIAz3Eq6Cai63AuEokPwwxpK3QLj/pubhtml)
-  and [ConquestCapped](https://conquestcapped.com).
+- Data: [poe.ninja](https://poe.ninja), [poe2db](https://poe2db.tw), the official trade API. The tier list summary credits
+  [ConquestCapped](https://conquestcapped.com).

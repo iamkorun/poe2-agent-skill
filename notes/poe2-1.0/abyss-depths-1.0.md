@@ -1,11 +1,10 @@
 # Alternative path: Abyssal Depths rush (PoE2 1.0)
 
-An alternative to the Grand Expedition chest run and to the Rogue Exile abyss setup. Research and sources are in `redviles-strats-1.0.md` under "Abyssal Depths rush in other sources". Prices were checked on 2026-12-22.
+An alternative to the Grand Expedition chest run and to the Rogue Exile abyss setup. Prices were checked on 2026-12-22.
 
 ## Why
 - Rares inside Abyssal Depths can drop Omen of Light (14.9 div) and Omen of Abyssal Echoes (2.4 div). The Large Trove holds Abyssal Eyes and Lineage Supports.
 - Depths are +1 area level, which gives good crafting bases.
-- Redviles' Depth rush gives the best omen rate of his abyss setups: 1 Echo or Light per 7-9 maps.
 - Arkk's 100-map test (0.5.5) found the cheap Depths Rush the most profitable abyss setup; the expensive Omen of Light setup barely broke even.
 
 ## Setup
@@ -13,7 +12,7 @@ An alternative to the Grand Expedition chest run and to the Rogue Exile abyss se
   - Close to the Surface (required: waystone mods then apply inside the Depths).
   - Balance of Power on Amanamu, Vile Treasures on Omens, Lord of the Pit on effectiveness per closed pit.
   - From Below, Dark Depths, Sprawling Rupture, Unholy Influence, Abyssal Ire.
-  - Redviles uses Ulaman and Doryani instead; Arkk used Jado.
+  - Arkk used Jado instead.
 - **Tablets:** 3x Abyss Tablet with "Abysses in Map have (10-20)% increased chance to lead to an Abyssal Depths" (16%+) plus Monster Rarity or Rare Monsters. Keep them cheap.
 - **Waystone:** T15-16 with Monster Rarity, Item Rarity and Monster Effectiveness. Also avoid the mods that hurt this build.
 - **In the map:**
@@ -27,7 +26,7 @@ An alternative to the Grand Expedition chest run and to the Rogue Exile abyss se
   - (seller): 11 chaos, 7 uses (Depths 17%, Monster Rarity 19%).
   - (seller): 16 chaos, 10 uses (Depths 20%, Rare Monsters 28%, Pack 6%).
   - Link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOywqDMBBFf6XMWopJNGp3_YfuipSoKQR8YSalIvn3Tlq7EFtmd-Ye7l3AokJn4bTAMKIZejiB1bWbVNVq8BHgPGpi52q29nAJFCF6WyRdl-9f9Q3hu2lRT5-HaQibbmxNbfAYhBsXskg4k0VM2YdqnQ69naFS6X20Ovq5cTLOc8FEvHcYSWXQ1g314Hrcp_yPXduOhCVcpiIXHP6sEFkhWJrGOSVKuhemcTtjOAEAAA
-- **Abyss Tablet with Depths plus abyss mods** (2026-12-22 evening). Redviles' Depth rush: Depths % is mandatory, and the extras can be any of rare monsters, monster rarity, abyssal modifiers, four-abyss chance, an additional abyss and so on.
+- **Abyss Tablet with Depths plus abyss mods** (2026-12-22 evening). Depths % is mandatory; the extras below are abyss-only mods.
   - Depths 16%+, 6+ uses, plus at least 1 of: four additional Abysses, an additional Abyss, extra rares from Abysses, Abyssal Modifiers chance. 3,223 listings, floor 18 chaos:
     - (seller): 18c, 10 uses (Depths 16%, +1 Abyss, Item Rarity 10%).
     - (seller): 18c, 10 uses (Depths 17%, +1 Abyss, Pack 7%).

@@ -57,7 +57,6 @@ UniqueAccessories, UniqueJewels, UniqueFlasks, UniqueCharms, UniqueTablets. Valu
 
 | What | Where | Access |
 |---|---|---|
-| Redviles Strats sheet (profit/map, tablets) | pubhtml `https://docs.google.com/spreadsheets/d/e/2PACX-1vSyu1v9Q_YJn6Jg0fpsD0iH1oqu2RjxHT5GEZK4hC_ERnvCLO4eAIAz3Eq6Cai63AuEokPwwxpK3QLj/pubhtml`; CSV per tab: `.../pub?gid=<gid>&single=true&output=csv` (PoE2 1.0 = 490903713, 0.5.5 = 356088763) | curl (CSV) |
 | ConquestCapped guides and tier list | `https://conquestcapped.com/...` | blocked; PW, read `document.body.innerText`, click tabs by exact leaf text |
 | dving.net | | blocked; PW |
 | GGG patch notes / forum | `https://www.pathofexile.com/forum/view-forum/2212` (PoE2 patch notes) | PW if blocked |

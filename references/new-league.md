@@ -24,7 +24,6 @@ Run this checklist once when a league or patch lands, then save what changed.
 6. **Thai names**: re-check the "Verified pairs" table in `references/thai.md` with `trade.py data ... --lang both`.
    Also fetch one waystone through `trade.py search --lang th` and confirm the header labels.
 7. **Notes**: make `notes/poe2-<version>/` with a README. Then:
-   - Find the new tab of the Redviles sheet: open pubhtml in Playwright and read the tab list for its gid.
    - Read the new tier lists (ConquestCapped).
    - Re-test old strategies before copying them over.
 8. **Mechanics that often move**:
